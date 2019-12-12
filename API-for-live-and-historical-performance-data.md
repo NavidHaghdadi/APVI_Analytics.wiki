@@ -16,7 +16,7 @@ And for **historical** data you can specify the `date` and use the below format:
 The `date` should be in the format of `YYYY-MM-DD` (e.g. `2018-07-24`)
 
 ### Response:
-The response is a `json` file with the fields: `capacity`, `performance`, `output`, and `load`.
+The response is a `json` file with the fields: `capacity`, `performance`, `output`, and `load`. A sample file can be found [here](https://github.com/NavidHaghdadi/APVI_Analytics/blob/master/Sample.json).
 
 **Capacity**:
 
@@ -39,4 +39,4 @@ State level demand data is sourced from the Australian Energy Market Operator (A
 
 ### Work with the API data
 
-To access the API data you can simply type the APIs in your browser and download the json file as text. You can install a “json viewer” extension to your browser (Firefox has built-in viewer) to view the json file in a more readable format with ability to interact with the data (e.g. show/hide fields, regions, etc). Or you can access the API by another programming language and process the data. A sample python files is prepared which can be used to download the data for a range of dates and filter the data by postcode region or by field and also save the data into CSV. The sample file can be accessed [here](https://github.com/NavidHaghdadi/APVI_Analytics/blob/master/APIDataRead.py).
+To access the API data you can simply type the APIs in your browser and download the json file as text. You can install a “json viewer” extension to your browser (Firefox has built-in viewer) to view the json file in a more readable format with ability to interact with the data (e.g. show/hide fields, regions, etc). Or you can access the API by another programming language and process the data. A sample python files is prepared which can be used to download the data for a range of dates and filter the data by postcode region or by field and also save the data into CSV. This python file can be accessed [here](https://github.com/NavidHaghdadi/APVI_Analytics/blob/master/APIDataRead.py).
