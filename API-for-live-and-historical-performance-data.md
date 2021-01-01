@@ -7,11 +7,11 @@ The **APVI PV performance API** has two formats for live and historical data.
 
 To access the **live** data (the current day until the last available data) use the following API:
 
-`https://pv-map.apvi.org.au/api/v1/2-digit/today.json?access_token={token}`
+`https://pv-map.apvi.org.au/api/v2/2-digit/today.json?access_token={token}`
 
 And for **historical** data you can specify the `date` and use the below format:
 
-`https://pv-map.apvi.org.au/api/v1/2-digit/{date}.json?access_token={token}`
+`https://pv-map.apvi.org.au/api/v2/2-digit/{date}.json?access_token={token}`
 
 The `date` should be in the format of `YYYY-MM-DD` (e.g. `2018-07-24`)
 
@@ -26,7 +26,7 @@ Total installed capacity of PV systems in each two digit postcode region (all po
 
 The average performance (output as a percentage of rated capacity) of all PV systems contributing into the database, for each 2-digit postcode in each 15 min interval. Live output data of more than 6000 PV systems is sourced and processed to estimate the average PV system performance in each 2-digit postcode region. Data is reported in percentage. For example, 53 means 53% of rated capacity, or 0.53MW per 1MW installed capacity (DC).
 
-The PV performance is kindly contributed by SMA Australia via the SMA Sunny Portal database and sourced from PVOutput.org. The data may not be representative of the average PV system output in all parts of Australia. In particular, in some ‘2-digit postcode regions’ (regions with postcodes beginning in the same first two digits), a small number of systems are contributing data and larger systems may dominate the aggregate.
+The PV performance is kindly contributed by Solar Analytics and PVOutput.org. The data may not be representative of the average PV system output in all parts of Australia. In particular, in some ‘2-digit postcode regions’ (regions with postcodes beginning in the same first two digits), a small number of systems are contributing data and larger systems may dominate the aggregate.
 For Australian users, data is displayed in the user's timezone, so generation from PV from systems east of the users timezone will present with an earlier sunrise, and systems west of the users timezone, a later sunrise. For international users, Australian Eastern Standard Time (AEST) is used for all data, as per the convention in the National Electricity Market. The timestamp format is `YYYY-MM-DD HH:mm:ss +ZZZZ`, for example, `2018-08-19 07:15:00 +1000`. The `+ZZZZ` represent time difference from GMT, for example `+1000` means `GMT+10` (Australia/Sydney timezone). 
 
 **Output:**
